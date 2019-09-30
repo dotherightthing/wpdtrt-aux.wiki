@@ -95,7 +95,7 @@ React app providing a multitude of filters:
 * just show SC counts
 * just show test counts
 
-### 3. Test page (could be a separate plugin)
+### 3. Test/Recipe page (could be a separate plugin)
 
 React app providing different page modes:
 
