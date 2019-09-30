@@ -94,6 +94,7 @@ React app providing a multitude of filters:
 * tooltips to save space
 * just show SC counts
 * just show test counts
+* show icons instead of text (good for apps)
 
 ### 3. Test/Recipe page (could be a separate plugin)
 
