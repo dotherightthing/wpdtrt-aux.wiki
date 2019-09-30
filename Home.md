@@ -57,6 +57,16 @@ Taxonomies to categorise authored site/blog content and provide lots of contextu
   * JAWS
   * TalkBack
   * Narrator
+* Audience
+  * Blind
+  * Deaf-Blind
+  * Aged
+  * Busy
+  * Deaf
+  * Mobile
+  * Learning difficulties
+  * Dementia
+  * Developer
 
 ### 2. Visual Search
 
