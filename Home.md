@@ -71,6 +71,10 @@ Taxonomies to categorise authored site/blog content and provide lots of contextu
   * Automated
   * Semi-automated
   * Human
+* Test accuracy
+  * High
+  * Medium
+  * Low
 
 ### 2. Visual Search
 
