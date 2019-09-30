@@ -113,6 +113,8 @@ React app providing different page modes:
 * HTML5
 * WAI-ARIA
 
+---
+
 ### Examples
 
 #### Categorised Post
@@ -126,6 +128,14 @@ React app providing different page modes:
   * Ease-of-use: 2/3
   * Quality of results: 3/3
   * Affordability: 1/3
+
+#### WCAG SC page
+
+* SC: 1.2.3 Make Foo Barable
+* Load test X
+* Load results from Project Y (admin only)
+* Failure affects people with: [Audience]
+* Difficulty: Hard
 
 #### Test page with steps
 
