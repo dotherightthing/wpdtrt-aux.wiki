@@ -1,7 +1,4 @@
 # DTRT AUX
-**A**ccessibility **U**sability e**X**plorer
-
-WordPress plugin built with the [DTRT WordPress Plugin Boilerplate Generator](https://github.com/dotherightthing/generator-wpdtrt-plugin-boilerplate).
 
 ## Goals
 
@@ -93,6 +90,13 @@ React app providing different page modes:
   * form is replaced by results table
   * share link
   * access to the taxonomies
+
+### Technology
+
+* React
+* ES6
+* HTML5
+* WAI-ARIA
 
 ### Examples
 
