@@ -8,7 +8,7 @@
 Taxonomies to categorise authored site/blog content and provide lots of contextual information to post readers via 'see also' lists/links:
 
 * WCAG Guidelines
-  * Version (2.0, 2.1)
+  * Version (1.0, 2.0, 2.1, 2.n)
   * Conformance Level (A, AA, AAA)
   * Principle (P/O/U/R)
   * Guideline
