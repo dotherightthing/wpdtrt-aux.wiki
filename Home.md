@@ -23,6 +23,7 @@ Taxonomies to categorise authored site/blog content and provide lots of contextu
   * Resource (link/video/podcast)
   * Quote
   * Opinion
+  * Glossary term
 * Tool type
   * Authoring tool
   * Assistive technology
@@ -108,6 +109,7 @@ React app providing different page modes:
 #### Test page with steps
 
 * Post title: Testing headings on VoiceOver (iOS)
+* Summary: VoiceOver is a Screen Reader developed by Apple. It ships with both MacOS and iOS and works with multiple inputs including keyboard, touchscreen, single and multi button switches.
 * AT: VoiceOver
 * Device: iPhone (OS: iOS, Browser: Safari, Version: Select)
 * Goal: Test that headings are exposed to AT and make sense out of context
