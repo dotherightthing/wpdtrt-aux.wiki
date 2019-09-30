@@ -38,18 +38,24 @@ Taxonomies to categorise authored site/blog content and provide lots of contextu
   * Low
   * Medium
   * High
-
-#### Example
-
-* Post title: Authoring accessible PDFs with Prince
-* Tech Type: Authoring Tool
-* WCAG SC: 1.3.1, x.n.y
-* Other standards: PDF/UA-1
-* Rating
-  * Features: 2/3
-  * Ease-of-use: 2/3
-  * Quality of results: 3/3
-  * Affordability: 1/3
+* Device
+  * iPhone
+  * iPad
+  * Windows laptop
+  * Windows netbook
+  * Android
+* Browser
+  * Chrome
+  * Firefox
+  * Safari
+  * etc
+* Assistive Technologies
+  * VoiceOver
+  * NVDA
+  * Switch
+  * JAWS
+  * TalkBack
+  * Narrator
 
 ### 2. Visual Search
 
@@ -84,3 +90,41 @@ React app providing different page modes:
   * form is replaced by results table
   * share link
   * access to the taxonomies
+
+### Examples
+
+#### Categorised Post
+
+* Post title: Authoring accessible PDFs with Prince
+* Tech Type: Authoring Tool
+* WCAG SC: 1.3.1, x.n.y
+* Other standards: PDF/UA-1
+* Rating
+  * Features: 2/3
+  * Ease-of-use: 2/3
+  * Quality of results: 3/3
+  * Affordability: 1/3
+
+#### Test page with steps
+
+* Post title: Testing headings on VoiceOver (iOS)
+* AT: VoiceOver
+* Device: iPhone (OS: iOS, Browser: Safari, Version: Select)
+* Goal: Test that headings are exposed to AT and make sense out of context
+* Guidelines: WCAG
+* WCAG: SC 1.2.3
+* Steps/Results:
+  1. Launch VoiceOver
+  2. Place two fingers on the screen and turn an invisible knob
+  3. Turn until 'headings' are announced
+  4. The headings are announced
+  5. The headings are in the correct order
+  6. The purpose of each heading is clear
+  7. Double-tap the screen to jump to the heading
+  8. The content following the heading relates to the heading text
+* Related concepts: Scanning
+* Adaptive Strategies (Heuristics): ...
+* Testing tricks:
+  1. Go for a walk and try to use the app without looking at your phone (see post >)
+  2. Keep a Testing Towel by your desk, to cover your monitor
+* Reality Check: This technique is popular with 75% of surveyed users (4)
