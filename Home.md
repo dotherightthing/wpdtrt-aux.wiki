@@ -67,6 +67,10 @@ Taxonomies to categorise authored site/blog content and provide lots of contextu
   * Learning difficulties
   * Dementia
   * Developer
+* Test type:
+  * Automated
+  * Semi-automated
+  * Human
 
 ### 2. Visual Search
 
