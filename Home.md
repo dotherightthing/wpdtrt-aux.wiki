@@ -23,6 +23,7 @@ Taxonomies to categorise authored site/blog content and provide lots of contextu
   * Quote
   * Opinion
   * Glossary term
+  * Rating, because..
 * Tool type
   * Authoring tool
   * Assistive technology
